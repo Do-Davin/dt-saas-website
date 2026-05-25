@@ -18,11 +18,11 @@ export function BusinessTypesSection() {
           </p>
           <h2
             id="business-types-title"
-            className="heading-balanced mt-3 text-balance text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl lg:text-[2.75rem]"
+            className="heading-balanced mt-3 text-balance text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-[2.75rem]"
           >
             {t('businessTypes.title')}
           </h2>
-          <p className="lead-balanced mx-auto mt-5 max-w-2xl text-pretty text-base font-medium leading-relaxed text-ink-muted sm:text-lg">
+          <p className="lead-balanced mx-auto mt-5 max-w-2xl text-pretty text-base font-black leading-relaxed text-slate-500 sm:text-lg">
             {t('businessTypes.subtitle')}
           </p>
         </Reveal>
@@ -39,7 +39,7 @@ export function BusinessTypesSection() {
                   <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition-colors duration-300 group-hover:bg-brand-100">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <h3 className="heading-balanced mt-5 text-lg font-bold text-ink sm:text-xl">
+                  <h3 className="heading-balanced mt-5 text-lg font-black text-ink sm:text-xl">
                     {t(bt.nameKey)}
                   </h3>
                   <p className="lead-balanced mt-2 text-sm leading-relaxed text-ink-muted sm:text-[15px]">

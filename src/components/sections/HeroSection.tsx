@@ -13,14 +13,14 @@ export function HeroSection() {
         {/* Copy */}
         <div className="lg:col-span-6">
           <h1
-            className="animate-fade-up heading-balanced max-w-2xl text-balance text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.5rem]"
+            className="animate-fade-up heading-balanced max-w-2xl text-balance text-4xl font-black leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.5rem]"
             style={{ animationDelay: '0ms' }}
           >
             {t('hero.headline')}
           </h1>
 
           <p
-            className="animate-fade-up lead-balanced mt-7 max-w-xl text-pretty text-lg font-medium leading-relaxed text-ink-muted sm:text-[1.35rem] sm:leading-[1.6]"
+            className="animate-fade-up lead-balanced mt-7 max-w-xl text-pretty text-lg font-black leading-relaxed text-slate-500 sm:text-[1.35rem] sm:leading-[1.6]"
             style={{ animationDelay: '120ms' }}
           >
             {t('hero.subtitle')}

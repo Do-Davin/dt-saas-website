@@ -11,10 +11,10 @@ export function NotFoundPage() {
       <p className="text-sm font-semibold uppercase tracking-wider text-brand-600">
         404
       </p>
-      <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">
+      <h1 className="mt-3 text-4xl font-black tracking-tight text-ink sm:text-5xl">
         {t('notFound.title')}
       </h1>
-      <p className="mt-4 max-w-lg text-base text-ink-muted">
+      <p className="mt-4 max-w-lg text-base font-black text-slate-500">
         {t('notFound.description')}
       </p>
       <Link

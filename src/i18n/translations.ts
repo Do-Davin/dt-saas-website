@@ -16,6 +16,7 @@ export type TranslationKey =
   | 'cta.exploreFeatures'
   | 'cta.viewPlans'
   | 'cta.comingSoon'
+  | 'cta.joinEarly'
 
   // hero
   | 'hero.headline'
@@ -92,20 +93,26 @@ export type TranslationKey =
   | 'pricing.perYear'
   | 'pricing.placeholder'
   | 'pricing.popular'
+  | 'pricing.cta.contact'
   | 'pricing.starter.name'
   | 'pricing.starter.desc'
-  | 'pricing.growth.name'
-  | 'pricing.growth.desc'
   | 'pricing.pro.name'
   | 'pricing.pro.desc'
+  | 'pricing.pro.badge'
+  | 'pricing.pro.helper'
+  | 'pricing.custom.name'
+  | 'pricing.custom.desc'
+  | 'pricing.custom.price'
   | 'pricing.feature.menu'
   | 'pricing.feature.menuPro'
   | 'pricing.feature.dashboard'
   | 'pricing.feature.orders'
+  | 'pricing.feature.itemMgmt'
   | 'pricing.feature.pos'
   | 'pricing.feature.multiBranch'
   | 'pricing.feature.support'
   | 'pricing.feature.prioritySupport'
+  | 'pricing.feature.customWorkflow'
 
   // final cta
   | 'finalCta.eyebrow'
@@ -141,6 +148,7 @@ export const TRANSLATIONS: Record<LanguageCode, Dictionary> = {
     'cta.exploreFeatures': 'Explore Features',
     'cta.viewPlans': 'View Plans',
     'cta.comingSoon': 'Coming Soon',
+    'cta.joinEarly': 'Join Early',
 
     'hero.headline': 'Run your business from one smart digital workspace',
     'hero.subtitle':
@@ -239,23 +247,30 @@ export const TRANSLATIONS: Record<LanguageCode, Dictionary> = {
     'pricing.placeholder':
       'Prices are placeholders and may change before launch.',
     'pricing.popular': 'Most popular',
+    'pricing.cta.contact': 'Contact Us',
     'pricing.starter.name': 'Starter',
     'pricing.starter.desc':
       'For small businesses starting with a digital menu.',
-    'pricing.growth.name': 'Growth',
-    'pricing.growth.desc':
-      'For businesses that need dashboard, orders, and team workflow.',
     'pricing.pro.name': 'Pro',
     'pricing.pro.desc':
-      'For businesses preparing POS, multi-branch, and advanced operations.',
+      'For growing businesses that need dashboard, orders, and team workflow.',
+    'pricing.pro.badge': 'Best value for growing businesses',
+    'pricing.pro.helper':
+      'Includes the core tools most businesses need to start digital operations.',
+    'pricing.custom.name': 'Custom',
+    'pricing.custom.desc':
+      'For businesses preparing for POS, multi-branch, advanced operations, or custom setup.',
+    'pricing.custom.price': 'Custom',
     'pricing.feature.menu': 'Digital menu / catalog',
     'pricing.feature.menuPro': 'Advanced menu customization',
     'pricing.feature.dashboard': 'Business dashboard',
     'pricing.feature.orders': 'Orders & requests',
+    'pricing.feature.itemMgmt': 'Product/service management',
     'pricing.feature.pos': 'POS-ready setup',
     'pricing.feature.multiBranch': 'Multi-branch support',
     'pricing.feature.support': 'Standard support',
     'pricing.feature.prioritySupport': 'Priority support',
+    'pricing.feature.customWorkflow': 'Custom workflow support',
 
     'finalCta.eyebrow': 'Ready when you are',
     'finalCta.title':
@@ -289,6 +304,7 @@ export const TRANSLATIONS: Record<LanguageCode, Dictionary> = {
     'cta.exploreFeatures': 'មើលមុខងារ',
     'cta.viewPlans': 'មើលគម្រោង',
     'cta.comingSoon': 'មកដល់ឆាប់ៗ',
+    'cta.joinEarly': 'ចូលរួមដំបូង',
 
     'hero.headline': 'គ្រប់គ្រងអាជីវកម្មរបស់អ្នកក្នុងកន្លែងឌីជីថលតែមួយ',
     'hero.subtitle':
@@ -386,23 +402,30 @@ export const TRANSLATIONS: Record<LanguageCode, Dictionary> = {
     'pricing.placeholder':
       'តម្លៃនេះគ្រាន់តែបណ្តោះអាសន្ន ហើយអាចផ្លាស់ប្តូរមុនពេលដាក់ឱ្យដំណើរការ។',
     'pricing.popular': 'ពេញនិយមបំផុត',
+    'pricing.cta.contact': 'ទាក់ទងយើង',
     'pricing.starter.name': 'Starter',
     'pricing.starter.desc':
       'សម្រាប់អាជីវកម្មតូចដែលចាប់ផ្តើមជាមួយម៉ឺនុយឌីជីថល។',
-    'pricing.growth.name': 'Growth',
-    'pricing.growth.desc':
-      'សម្រាប់អាជីវកម្មដែលត្រូវការផ្ទាំងគ្រប់គ្រង ការបញ្ជាទិញ និងលំហូរការងារក្រុម។',
     'pricing.pro.name': 'Pro',
     'pricing.pro.desc':
-      'សម្រាប់អាជីវកម្មដែលត្រៀម POS សាខាច្រើន និងប្រតិបត្តិការកម្រិតខ្ពស់។',
+      'សម្រាប់អាជីវកម្មកំពុងរីកលូតលាស់ ដែលត្រូវការផ្ទាំងគ្រប់គ្រង ការបញ្ជាទិញ និងលំហូរការងារក្រុម។',
+    'pricing.pro.badge': 'តម្លៃល្អបំផុតសម្រាប់អាជីវកម្មកំពុងរីកលូតលាស់',
+    'pricing.pro.helper':
+      'រួមបញ្ចូលឧបករណ៍សំខាន់ៗដែលអាជីវកម្មភាគច្រើនត្រូវការ ដើម្បីចាប់ផ្តើមប្រតិបត្តិការឌីជីថល។',
+    'pricing.custom.name': 'Custom',
+    'pricing.custom.desc':
+      'សម្រាប់អាជីវកម្មដែលត្រៀមសម្រាប់ POS សាខាច្រើន ប្រតិបត្តិការកម្រិតខ្ពស់ ឬការរៀបចំតាមតម្រូវការ។',
+    'pricing.custom.price': 'តាមតម្រូវការ',
     'pricing.feature.menu': 'ម៉ឺនុយ / កាតាឡុកឌីជីថល',
     'pricing.feature.menuPro': 'ការកំណត់ម៉ឺនុយកម្រិតខ្ពស់',
     'pricing.feature.dashboard': 'ផ្ទាំងគ្រប់គ្រងអាជីវកម្ម',
     'pricing.feature.orders': 'ការបញ្ជាទិញ និងសំណើ',
+    'pricing.feature.itemMgmt': 'ការគ្រប់គ្រងផលិតផល និងសេវាកម្ម',
     'pricing.feature.pos': 'រៀបចំសម្រាប់ POS',
     'pricing.feature.multiBranch': 'គាំទ្រសាខាច្រើន',
     'pricing.feature.support': 'ការគាំទ្រស្តង់ដារ',
     'pricing.feature.prioritySupport': 'ការគាំទ្រអាទិភាព',
+    'pricing.feature.customWorkflow': 'ការគាំទ្រលំហូរការងារតាមតម្រូវការ',
 
     'finalCta.eyebrow': 'ត្រៀមរួចរាល់សម្រាប់អ្នក',
     'finalCta.title':

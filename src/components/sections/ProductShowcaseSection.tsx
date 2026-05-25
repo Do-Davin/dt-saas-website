@@ -31,11 +31,11 @@ export function ProductShowcaseSection({ entry }: ProductShowcaseSectionProps) {
             </p>
             <h2
               id={`showcase-${entry.id}-title`}
-              className="heading-balanced mt-3 text-balance text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl lg:text-[2.75rem]"
+              className="heading-balanced mt-3 text-balance text-3xl font-black leading-tight tracking-tight text-ink sm:text-4xl lg:text-[2.75rem]"
             >
               {t(entry.titleKey)}
             </h2>
-            <p className="lead-balanced mt-5 max-w-xl text-pretty text-base font-medium leading-relaxed text-ink-muted sm:text-lg">
+            <p className="lead-balanced mt-5 max-w-xl text-pretty text-base font-black leading-relaxed text-slate-500 sm:text-lg">
               {t(entry.descKey)}
             </p>
             <ul className="mt-7 space-y-3.5">

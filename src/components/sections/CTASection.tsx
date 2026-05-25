@@ -31,11 +31,11 @@ export function CTASection() {
             </p>
             <h2
               id="final-cta-title"
-              className="heading-balanced mx-auto mt-3 max-w-3xl text-balance text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-[2.75rem]"
+              className="heading-balanced mx-auto mt-3 max-w-3xl text-balance text-3xl font-black leading-tight tracking-tight sm:text-4xl lg:text-[2.75rem]"
             >
               {t('finalCta.title')}
             </h2>
-            <p className="lead-balanced mx-auto mt-5 max-w-2xl text-pretty text-base font-medium leading-relaxed text-brand-100 sm:text-lg">
+            <p className="lead-balanced mx-auto mt-5 max-w-2xl text-pretty text-base font-black leading-relaxed text-slate-300 sm:text-lg">
               {t('finalCta.subtitle')}
             </p>
 
