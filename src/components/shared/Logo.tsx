@@ -21,7 +21,7 @@ export function Logo({ className, showWordmark = true }: LogoProps) {
         height={36}
         loading="eager"
         decoding="async"
-        className="h-8 w-auto object-contain sm:h-9"
+        className="h-2 w-auto object-contain sm:h-6"
       />
       {showWordmark ? (
         <span className="text-lg font-bold tracking-tight sm:text-xl">
