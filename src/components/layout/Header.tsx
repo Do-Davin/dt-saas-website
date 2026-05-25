@@ -57,10 +57,7 @@ export function Header() {
             <a
               key={item.hash}
               href={item.hash}
-              className={cn(
-                'group relative rounded-md px-3 py-2 text-sm font-medium text-ink-muted transition-colors duration-150 hover:text-ink',
-                'after:absolute after:bottom-1 after:left-3 after:right-3 after:h-0.5 after:scale-x-0 after:rounded-full after:bg-brand-600 after:transition-transform after:duration-200 hover:after:scale-x-100',
-              )}
+              className="rounded-md px-3 py-2 text-sm font-bold text-ink-muted transition-colors duration-150 hover:text-brand-600"
             >
               <span className="label-balanced">{t(item.labelKey)}</span>
             </a>
@@ -102,7 +99,7 @@ export function Header() {
                 key={item.hash}
                 href={item.hash}
                 onClick={closeMobile}
-                className="rounded-md px-3 py-3 text-base font-medium text-ink hover:bg-surface-muted"
+                className="rounded-md px-3 py-3 text-base font-bold text-ink-muted transition-colors duration-150 hover:text-brand-600"
               >
                 <span className="label-balanced">{t(item.labelKey)}</span>
               </a>

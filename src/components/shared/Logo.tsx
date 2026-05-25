@@ -1,5 +1,4 @@
 import { cn } from '@/lib/utils'
-import logoSrc from '@/assets/logo/dt-logo.png'
 import { SITE } from '@/constants/site'
 
 interface LogoProps {
@@ -17,13 +16,12 @@ export function Logo({ className, showWordmark = true }: LogoProps) {
       aria-label={SITE.name}
     >
       <img
-        src={logoSrc}
-        alt=""
-        width={36}
+        src="/logo.svg"
+        alt={showWordmark ? '' : SITE.name}
         height={36}
         loading="eager"
         decoding="async"
-        className="h-9 w-9 rounded-md object-contain"
+        className="h-8 w-auto object-contain sm:h-9"
       />
       {showWordmark ? (
         <span className="text-lg font-bold tracking-tight sm:text-xl">
